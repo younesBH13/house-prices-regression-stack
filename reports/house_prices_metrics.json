@@ -1,0 +1,41 @@
+{
+  "audit": {
+    "raw_rows": 1460,
+    "cleaned_rows": 1458,
+    "outliers_removed": 2,
+    "missing_cells_before": 6958,
+    "total_features_after_eng": 95
+  },
+  "models": {
+    "Ridge": {
+      "cv_rmsle": 0.11526,
+      "cv_mae_usd": 13868.0,
+      "cv_r2_log": 0.9168
+    },
+    "ElasticNet": {
+      "cv_rmsle": 0.11336,
+      "cv_mae_usd": 13705.0,
+      "cv_r2_log": 0.9195
+    },
+    "LightGBM": {
+      "cv_rmsle": 0.1221,
+      "cv_mae_usd": 14808.0,
+      "cv_r2_log": 0.9066
+    },
+    "XGBoost": {
+      "cv_rmsle": 0.1164,
+      "cv_mae_usd": 14279.0,
+      "cv_r2_log": 0.9151
+    },
+    "CatBoost": {
+      "cv_rmsle": 0.11455,
+      "cv_mae_usd": 13920.0,
+      "cv_r2_log": 0.9178
+    },
+    "Stacked Hybrid Ensemble": {
+      "cv_rmsle": 0.11064,
+      "cv_mae_usd": 13169.0,
+      "cv_r2_log": 0.9233
+    }
+  }
+}
